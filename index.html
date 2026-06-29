@@ -40,17 +40,12 @@
             border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
-        .static-container img, .profile-img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
         iframe { width: 100%; height: 100%; border: none; }
     </style>
 </head>
 <body class="selection:bg-purple-500 selection:text-white">
 
+    <!-- Navigation -->
     <nav class="fixed top-0 w-full z-50 p-6 flex justify-between items-center mix-blend-difference">
         <span class="font-bold text-xl tracking-tighter uppercase">Shubham Mer</span>
         <div class="flex gap-6 text-sm font-medium uppercase tracking-widest">
@@ -60,6 +55,7 @@
         </div>
     </nav>
 
+    <!-- Hero Section -->
     <section class="min-h-screen flex flex-col justify-center px-6 lg:px-24 pt-20">
         <div class="grid lg:grid-cols-2 gap-12 items-center">
             <div class="space-y-8 text-center lg:text-left">
@@ -85,10 +81,12 @@
         </div>
     </section>
 
+    <!-- 6 Video Edits Portfolio -->
     <section id="work" class="py-24 px-6 lg:px-24">
         <h2 class="text-5xl font-bold tracking-tighter uppercase mb-16">The Edit Suite</h2>
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
             
+            <!-- POV Edit -->
             <div class="space-y-4">
                 <div class="reel-container">
                     <iframe src="https://www.instagram.com/reel/DPA0GLhiLWY/embed" scrolling="no"></iframe>
@@ -99,6 +97,7 @@
                 </div>
             </div>
 
+            <!-- Scroll Stopping -->
             <div class="space-y-4">
                 <div class="reel-container">
                     <iframe src="https://www.instagram.com/reel/DSzSjW1CjeO/embed" scrolling="no"></iframe>
@@ -109,6 +108,7 @@
                 </div>
             </div>
 
+            <!-- Visual Storytelling -->
             <div class="space-y-4">
                 <div class="reel-container">
                     <iframe src="https://www.instagram.com/reel/DOi7waME0vl/embed" scrolling="no"></iframe>
@@ -119,16 +119,18 @@
                 </div>
             </div>
 
+            <!-- Basic Edit (Updated Link, Views, and Label) -->
             <div class="space-y-4">
                 <div class="reel-container">
-                    <iframe src="https://www.instagram.com/reel/DKNHSFEyJLC/embed" scrolling="no"></iframe>
+                    <iframe src="https://www.instagram.com/reel/DZXt1OpJEkW/embed" scrolling="no"></iframe>
                 </div>
                 <div>
                     <h3 class="font-bold text-lg uppercase italic">Basic edit</h3>
-                    <p class="text-xs text-muted uppercase tracking-wider">3.9k Views • Business emotions</p>
+                    <p class="text-xs text-muted uppercase tracking-wider">30.1k Views • Business Ad</p>
                 </div>
             </div>
 
+            <!-- Trendy Hook -->
             <div class="space-y-4">
                 <div class="reel-container">
                     <iframe src="https://www.instagram.com/reel/DOpsX-VDNIn/embed" scrolling="no"></iframe>
@@ -139,6 +141,7 @@
                 </div>
             </div>
 
+            <!-- Sharp Edit -->
             <div class="space-y-4">
                 <div class="reel-container">
                     <iframe src="https://www.instagram.com/reel/DSmDuQMDAfR/embed" scrolling="no"></iframe>
@@ -151,10 +154,12 @@
         </div>
     </section>
 
+    <!-- 3 Static Visuals Portfolio (4:5 Ratio) -->
     <section class="py-24 px-6 lg:px-24 border-t border-white/5 bg-zinc-950/50">
         <h2 class="text-4xl font-bold mb-12 uppercase tracking-tighter">Static Strategy</h2>
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             
+            <!-- 1. Artist's Philosophy -->
             <div class="space-y-4">
                 <div class="static-container">
                     <iframe src="https://www.instagram.com/p/DXJwwMRGJ7z/embed" scrolling="no"></iframe>
@@ -162,13 +167,15 @@
                 <h3 class="font-bold text-sm uppercase">Artist’s Philosophy</h3>
             </div>
 
+            <!-- 2. Brand's POV (Updated Link and Label) -->
             <div class="space-y-4">
                 <div class="static-container">
-                    <iframe src="https://www.instagram.com/p/DUzTlwAjdLY/embed" scrolling="no"></iframe>
+                    <iframe src="https://www.instagram.com/p/DZ_0ekKjCCt/embed" scrolling="no"></iframe>
                 </div>
-                <h3 class="font-bold text-sm uppercase">Indian Minimal Carousel</h3>
+                <h3 class="font-bold text-sm uppercase">Brand's POV</h3>
             </div>
 
+            <!-- 3. Retro Aesthetics Carousel -->
             <div class="space-y-4">
                 <div class="static-container">
                     <iframe src="https://www.instagram.com/p/DTpGsuSCJzf/embed" scrolling="no"></iframe>
@@ -179,6 +186,7 @@
         </div>
     </section>
 
+    <!-- About Section -->
     <section id="about" class="py-24 px-6 lg:px-24">
         <div class="grid lg:grid-cols-2 gap-16 items-center">
             <div class="space-y-6">
@@ -194,11 +202,12 @@
                 </div>
             </div>
             <div class="aspect-square bg-zinc-900 rounded-[3rem] border border-purple/20 overflow-hidden">
-                <img src="shubham-mer-display-picture.jpg" alt="Shubham Mer" class="profile-img">
+                <img src="shubham-mer-display-picture.jpg" alt="Shubham Mer" class="w-full h-full object-cover">
             </div>
         </div>
     </section>
 
+    <!-- Contact Section -->
     <footer id="contact" class="py-24 px-6 lg:px-24 text-center border-t border-white/5">
         <h2 class="text-6xl lg:text-9xl font-bold mb-12 tracking-tighter uppercase italic">LET'S <span class="accent-purple">CREATE</span>.</h2>
         <div class="flex flex-col md:flex-row justify-center gap-8 md:gap-16 text-xl font-bold uppercase tracking-tight">
